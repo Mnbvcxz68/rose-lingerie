@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="700" viewBox="0 0 700 700">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbeaf0"/><stop offset="1" stop-color="#fff8fb"/></linearGradient></defs>
+    <rect width="700" height="700" fill="url(#g)"/><circle cx="350" cy="320" r="205" fill="#ce8ba5" opacity=".10"/>
+    <path d="M350 145 C250 75 170 185 220 285 C255 350 315 390 350 435 C385 390 445 350 480 285 C530 185 450 75 350 145Z" fill="#ce8ba5" opacity=".25"/>
+    <path d="M350 200 C280 150 220 220 255 290 C280 335 325 360 350 395 C375 360 420 335 445 290 C480 220 420 150 350 200Z" fill="none" stroke="#ce8ba5" stroke-width="8" opacity=".8"/>
+    <path d="M350 205 L350 410 M260 290 Q350 340 440 290" stroke="#ce8ba5" stroke-width="5" fill="none" opacity=".65"/>
+    <text x="350" y="545" text-anchor="middle" font-family="sans-serif" font-size="35" fill="#9d5a77">کلاسیک</text>
+    <text x="350" y="590" text-anchor="middle" font-family="sans-serif" font-size="17" letter-spacing="5" fill="#b98a9e">ROSE COLLECTION</text></svg>
